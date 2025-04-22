@@ -1,0 +1,536 @@
+[altTab-mod]
+disable-hover-select=false
+remove-delay=true
+
+[appindicator]
+icon-size=32
+tray-pos='left'
+
+[blur-my-shell]
+settings-version=2
+
+[blur-my-shell/coverflow-alt-tab]
+pipeline='pipeline_default'
+
+[blur-my-shell/dash-to-dock]
+pipeline='pipeline_default_rounded'
+unblur-in-overview=true
+
+[blur-my-shell/hidetopbar]
+compatibility=true
+
+[blur-my-shell/lockscreen]
+pipeline='pipeline_default'
+
+[blur-my-shell/overview]
+pipeline='pipeline_default'
+
+[blur-my-shell/panel]
+override-background=false
+pipeline='pipeline_default'
+
+[blur-my-shell/screenshot]
+pipeline='pipeline_default'
+
+[caffeine]
+indicator-position-max=1
+toggle-state=false
+
+[customize-clock-on-lockscreen]
+date-color='#ffffff'
+font-style='Ubuntu Sans'
+remove-date=false
+remove-time=false
+time-color='#ffffff'
+
+[dash-to-dock]
+dash-max-icon-size=40
+dock-fixed=false
+dock-position='LEFT'
+multi-monitor=true
+show-mounts=false
+show-mounts-network=false
+show-mounts-only-mounted=true
+show-trash=false
+
+[ding]
+check-x11wayland=true
+icon-size='standard'
+show-home=false
+start-corner='bottom-right'
+
+[dynamic-panel]
+addon-trigger-center=true
+addon-trigger-left=true
+addon-trigger-right=true
+auto-background=false
+background-mode=0
+blur=true
+colors-use-in-static=true
+dark-bg-color='rgb(0,0,0)'
+dark-fg-color='rgb(153,193,241)'
+detection-mode=0
+duration=250
+float-align=1
+float-width=85
+solid-type=0
+top-margin=10
+transparent=50
+transparent-menus-keep-alpha=false
+
+[hidetopbar]
+keep-round-corners=false
+mouse-sensitive=true
+
+[just-perfection]
+accent-color-icon=false
+accessibility-menu=true
+alt-tab-small-icon-size=0
+background-menu=true
+clock-menu=true
+clock-menu-position=0
+clock-menu-position-offset=0
+controls-manager-spacing-size=0
+dash=true
+dash-icon-size=0
+double-super-to-appgrid=true
+events-button=true
+invert-calendar-column-items=false
+keyboard-layout=true
+max-displayed-search-results=0
+osd=true
+panel=true
+panel-in-overview=true
+panel-notification-icon=true
+power-icon=true
+ripple-box=true
+search=true
+show-apps-button=true
+startup-status=0
+support-notifier-showed-version=34
+support-notifier-type=0
+switcher-popup-delay=true
+theme=false
+weather=true
+window-demands-attention-focus=false
+window-picker-icon=true
+window-preview-caption=true
+window-preview-close-button=true
+workspace=true
+workspace-background-corner-size=0
+workspace-peek=true
+workspace-popup=true
+workspace-switcher-size=0
+workspace-wrap-around=true
+workspaces-in-app-grid=true
+
+[logoactivities]
+icon=true
+icon-name='start-here'
+label=false
+panel-indicator=false
+popup=false
+scroll=true
+text=''
+
+[netspeedsimplified]
+dscolor='rgb(53,132,228)'
+fontmode=2
+isvertical=false
+mode=4
+restartextension=false
+tdcolor='rgb(246,211,45)'
+togglebool=true
+tscolor='rgb(53,132,228)'
+wpos=1
+wposext=0
+
+[openbar]
+accent-color=['0.600', '0.757', '0.945']
+apply-accent-shell=false
+apply-all-shell=false
+apply-menu-notif=false
+apply-menu-shell=false
+autofg-bar=false
+autofg-menu=false
+autohg-bar=true
+autotheme-font=false
+autotheme-refresh=true
+bartype='Islands'
+bcolor=['0.102', '0.373', '0.706']
+bg-change=true
+bgalpha=0.0
+bgalpha-wmax=0.90000000000000002
+bgcolor=['0.141', '0.122', '0.192']
+bgcolor-wmax=['0.141', '0.122', '0.192']
+bgcolor2=['0.188', '0.298', '0.486']
+bguri='file:///home/richard/.local/share/backgrounds/2025-04-19-02-52-49-japan-background-digital-art%203.jpg'
+border-wmax=false
+bottom-margin=0.0
+boxalpha=0.0
+bradius=20.0
+buttonbg-wmax=true
+bwidth=1.0
+candyalpha=1.0
+candybar=false
+count1=222535
+count10=372
+count11=134
+count12=7
+count2=155062
+count3=84357
+count4=70346
+count5=68479
+count6=44754
+count7=12546
+count8=4111
+count9=3297
+cust-margin-wmax=true
+dark-accent-color=['0.600', '0.757', '0.945']
+dark-bcolor=['0.102', '0.373', '0.706']
+dark-bgcolor=['0.141', '0.122', '0.192']
+dark-bgcolor-wmax=['0.141', '0.122', '0.192']
+dark-bgcolor2=['0.188', '0.298', '0.486']
+dark-bguri='file:///home/richard/.local/share/backgrounds/2025-04-19-02-52-49-japan-background-digital-art%203.jpg'
+dark-dbgcolor=['0.600', '0.757', '0.945']
+dark-fgcolor=['0.600', '0.757', '0.945']
+dark-hcolor=['0.102', '0.373', '0.706']
+dark-iscolor=['0.082', '0.098', '0.188']
+dark-mbgcolor=['0.102', '0.373', '0.706']
+dark-mfgcolor=['1.000', '1.000', '1.000']
+dark-palette1=['77', '131', '170']
+dark-palette10=['138', '181', '206']
+dark-palette11=['112', '171', '204']
+dark-palette12=['185', '77', '84']
+dark-palette2=['214', '156', '175']
+dark-palette3=['8', '33', '63']
+dark-palette4=['20', '45', '91']
+dark-palette5=['142', '145', '178']
+dark-palette6=['21', '68', '111']
+dark-palette7=['48', '76', '124']
+dark-palette8=['215', '53', '96']
+dark-palette9=['251', '226', '217']
+dark-smbgcolor=['1.000', '1.000', '1.000']
+dashdock-style='Default'
+dbgcolor=['0.600', '0.757', '0.945']
+default-font='Sans 12'
+fgalpha=1.0
+fgcolor=['0.600', '0.757', '0.945']
+font='FiraCode Nerd Font Bold 12'
+gradient=false
+halpha=0.40000000000000002
+hcolor=['0.102', '0.373', '0.706']
+heffect=true
+height=30.0
+import-export=false
+isalpha=0.69999999999999996
+iscolor=['0.082', '0.098', '0.188']
+light-bguri='file:///home/richard/.local/share/backgrounds/2025-04-19-02-52-49-japan-background-digital-art%203.jpg'
+light-palette1=['77', '131', '170']
+light-palette10=['138', '181', '206']
+light-palette11=['112', '171', '204']
+light-palette12=['185', '77', '84']
+light-palette2=['214', '156', '175']
+light-palette3=['8', '33', '63']
+light-palette4=['20', '45', '91']
+light-palette5=['142', '145', '178']
+light-palette6=['21', '68', '111']
+light-palette7=['48', '76', '124']
+light-palette8=['215', '53', '96']
+light-palette9=['251', '226', '217']
+margin=2.0
+margin-wmax=0.0
+mbgcolor=['0.102', '0.373', '0.706']
+menustyle=false
+mfgalpha=0.0
+mfgcolor=['1.000', '1.000', '1.000']
+monitor-height=1800
+monitor-width=2880
+msalpha=1.0
+neon=true
+neon-wmax=false
+notif-radius=0.0
+palette1=['77', '131', '170']
+palette10=['138', '181', '206']
+palette11=['112', '171', '204']
+palette12=['185', '77', '84']
+palette2=['214', '156', '175']
+palette3=['8', '33', '63']
+palette4=['20', '45', '91']
+palette5=['142', '145', '178']
+palette6=['21', '68', '111']
+palette7=['48', '76', '124']
+palette8=['215', '53', '96']
+palette9=['251', '226', '217']
+pause-reload=false
+position='Top'
+reloadstyle=true
+set-bottom-margin=false
+set-fullscreen=true
+set-notif-position=true
+set-overview=true
+smbgcolor=['1.000', '1.000', '1.000']
+smbgoverride=true
+trigger-reload=false
+width-bottom=true
+width-left=true
+width-right=true
+width-top=true
+wmax-hbarhint=false
+wmaxbar=true
+
+[runcat]
+displaying-items='character-and-percentage'
+idle-threshold=10
+
+[search-light]
+animation-speed=65.0
+background-color=(0.0, 0.0, 0.0, 1.0)
+blur-background=true
+blur-brightness=0.59999999999999998
+blur-sigma=30.0
+border-color=(0.54779988527297974, 0.12449997663497925, 0.82999998331069946, 1.0)
+border-radius=2.1345291479820627
+border-thickness=2
+entry-font-size=1
+font-size=1
+monitor-count=1
+preferred-monitor=0
+scale-height=0.34999999999999998
+scale-width=0.25
+shortcut-search=['<Shift><Super>s']
+show-panel-icon=true
+text-color=(0.65799999237060547, 0.79631990194320679, 0.8399999737739563, 1.0)
+use-animations=false
+window-effect=0
+window-effect-color=(0.013333320617675781, 0.98026669025421143, 1.0, 1.0)
+
+[space-bar/appearance]
+active-workspace-background-color='rgb(153,193,241)'
+active-workspace-border-color='rgb(153,193,241)'
+active-workspace-border-radius=8
+active-workspace-border-width=0
+active-workspace-font-weight='600'
+active-workspace-padding-h=6
+active-workspace-padding-v=2
+active-workspace-text-color='rgb(248,228,92)'
+application-styles='.space-bar {\n  -natural-hpadding: 12px;\n}\n\n.space-bar-workspace-label.active {\n  margin: 0 4px;\n  background-color: rgb(153,193,241);\n  color: rgb(248,228,92);\n  border-color: rgb(153,193,241);\n  font-weight: 600;\n  border-radius: 8px;\n  border-width: 0px;\n  padding: 2px 6px;\n}\n\n.space-bar-workspace-label.inactive {\n  margin: 0 4px;\n  background-color: rgba(0,0,0,0);\n  color: rgb(119,118,123);\n  border-color: rgba(0,0,0,0);\n  font-weight: 600;\n  border-radius: 8px;\n  border-width: 0px;\n  padding: 2px 6px;\n}\n\n.space-bar-workspace-label.inactive.empty {\n  margin: 0 4px;\n  background-color: rgba(0,0,0,0);\n  color: rgba(255,255,255,0.5);\n  border-color: rgba(0,0,0,0);\n  font-weight: 600;\n  border-radius: 8px;\n  border-width: 0px;\n  padding: 2px 6px;\n}'
+empty-workspace-border-radius=8
+empty-workspace-border-width=0
+empty-workspace-font-weight='600'
+empty-workspace-padding-h=6
+empty-workspace-padding-v=2
+inactive-workspace-border-radius=8
+inactive-workspace-border-width=0
+inactive-workspace-font-weight='600'
+inactive-workspace-padding-h=6
+inactive-workspace-padding-v=2
+inactive-workspace-text-color='rgb(119,118,123)'
+workspace-margin=4
+workspaces-bar-padding=12
+
+[space-bar/behavior]
+indicator-style='workspaces-bar'
+smart-workspace-names=false
+toggle-overview=false
+
+[space-bar/shortcuts]
+enable-move-to-workspace-shortcuts=true
+
+[space-bar/state]
+version=33
+workspace-names-map='{"com.mattjakeman.ExtensionManager":["1"],"Brave":["1"],"org.gnome.Shell.Extensions":["1"],"gjs":["1"],"Code":["1"]}'
+
+[tiling-assistant]
+activate-layout0=@as []
+activate-layout1=@as []
+activate-layout2=@as []
+activate-layout3=@as []
+active-window-hint-color='rgb(211,70,21)'
+auto-tile=@as []
+center-window=@as []
+debugging-free-rects=@as []
+debugging-show-tiled-rects=@as []
+default-move-mode=0
+dynamic-keybinding-behavior=0
+focus-hint=0
+focus-hint-color='rgb(0,115,229)'
+import-layout-examples=false
+last-version-installed=51
+overridden-settings={'org.gnome.mutter.edge-tiling': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-left': <@mb nothing>, 'org.gnome.mutter.keybindings.toggle-tiled-right': <@mb nothing>}
+restore-window=['<Super>Down']
+search-popup-layout=@as []
+single-screen-gap=0
+tile-bottom-half=['<Super>KP_2']
+tile-bottom-half-ignore-ta=@as []
+tile-bottomleft-quarter=['<Super>KP_1']
+tile-bottomleft-quarter-ignore-ta=@as []
+tile-bottomright-quarter=['<Super>KP_3']
+tile-bottomright-quarter-ignore-ta=@as []
+tile-edit-mode=@as []
+tile-left-half=['<Super>Left', '<Super>KP_4']
+tile-left-half-ignore-ta=@as []
+tile-maximize=['<Super>Up', '<Super>KP_5']
+tile-maximize-horizontally=@as []
+tile-maximize-vertically=@as []
+tile-right-half=['<Super>Right', '<Super>KP_6']
+tile-right-half-ignore-ta=@as []
+tile-top-half=['<Super>KP_8']
+tile-top-half-ignore-ta=@as []
+tile-topleft-quarter=['<Super>KP_7']
+tile-topleft-quarter-ignore-ta=@as []
+tile-topright-quarter=['<Super>KP_9']
+tile-topright-quarter-ignore-ta=@as []
+tiling-popup-all-workspace=true
+toggle-always-on-top=@as []
+toggle-tiling-popup=@as []
+window-gap=0
+
+[unlock-dialog-background]
+brightness=0.0
+picture-uri='/home/richard/Pictures/Wallpapers/illustration-anime-city.jpg'
+picture-uri-dark='/home/richard/Pictures/Wallpapers/illustration-anime-city.jpg'
+radius=0
+
+[vertical-workspaces]
+aaa-loading-profile=true
+always-activate-selected-window=false
+animation-speed-factor=100
+app-display-module=true
+app-favorites-module=true
+app-folder-close-button=true
+app-folder-order=0
+app-folder-remove-button=1
+app-grid-active-preview=false
+app-grid-animation=4
+app-grid-bg-blur-sigma=100
+app-grid-bg-brightness=30
+app-grid-columns=0
+app-grid-content=2
+app-grid-folder-center=false
+app-grid-folder-columns=0
+app-grid-folder-icon-grid=2
+app-grid-folder-icon-size=-1
+app-grid-folder-rows=0
+app-grid-folder-spacing=12
+app-grid-icon-size=-1
+app-grid-incomplete-pages=false
+app-grid-names=1
+app-grid-order=0
+app-grid-page-height-scale=90
+app-grid-page-width-scale=90
+app-grid-performance=false
+app-grid-remember-page=false
+app-grid-rows=0
+app-grid-show-page-arrows=false
+app-grid-spacing=12
+app-menu-close-wins-ws=true
+app-menu-force-quit=true
+app-menu-move-app=true
+app-menu-window-tmb=true
+center-app-grid=true
+center-dash-to-ws=false
+center-search=true
+click-empty-close=false
+close-ws-button-mode=2
+dash-bg-color=0
+dash-bg-gs3-style=true
+dash-bg-opacity=80
+dash-bg-radius=0
+dash-icon-scroll=1
+dash-isolate-workspaces=false
+dash-max-icon-size=48
+dash-module=true
+dash-position=3
+dash-position-adjust=0
+dash-show-windows-before-activation=1
+delay-startup=false
+enable-page-shortcuts=false
+favorites-notify=1
+highlighting-style=1
+hot-corner-action=1
+hot-corner-fullscreen=true
+hot-corner-position=0
+hot-corner-ripples=true
+layout-module=true
+message-tray-module=true
+new-window-focus-fix=false
+new-window-monitor-fix=false
+notification-position=1
+osd-position=6
+osd-window-module=true
+overlay-key-module=true
+overlay-key-primary=1
+overlay-key-secondary=1
+overview-bg-blur-sigma=0
+overview-bg-brightness=30
+overview-esc-behavior=0
+overview-mode=0
+overview-select-window=0
+overview-sort-windows=0
+panel-module=true
+panel-overview-style=1
+panel-position=0
+panel-visibility=0
+profile-data-1={'workspaceThumbnailsPosition': '1', 'wsMaxSpacing': '350', 'wsPreviewScale': '95', 'secWsPreviewScale': '95', 'secWsPreviewShift': 'false', 'wsThumbnailsFull': 'false', 'secWsThumbnailsPosition': '2', 'dashPosition': '3', 'dashPositionAdjust': '0', 'wsTmbPositionAdjust': '-80', 'showWsTmbLabels': '3', 'showWsTmbLabelsOnHover': 'false', 'closeWsButtonMode': '2', 'secWsTmbPositionAdjust': '-80', 'dashMaxIconSize': '48', 'centerDashToWs': 'false', 'showAppsIconPosition': '1', 'wsThumbnailScale': '13', 'wsThumbnailScaleAppGrid': '13', 'secWsThumbnailScale': '13', 'showSearchEntry': 'true', 'centerSearch': 'true', 'centerAppGrid': 'true', 'dashBgOpacity': '80', 'dashBgColor': '0', 'dashBgRadius': '0', 'dashBgGS3Style': 'true', 'runningDotStyle': '1', 'enablePageShortcuts': 'false', 'showWsSwitcherBg': 'true', 'showWsPreviewBg': 'false', 'wsPreviewBgRadius': '30', 'showOverviewBackground': '1', 'overviewBgBrightness': '30', 'appGridBgBrightness': '30', 'searchBgBrightness': '30', 'overviewBgBlurSigma': '0', 'appGridBgBlurSigma': '100', 'smoothBlurTransitions': 'false', 'appGridAnimation': '4', 'searchViewAnimation': '0', 'workspaceAnimation': '1', 'animationSpeedFactor': '100', 'winPreviewIconSize': '1', 'winTitlePosition': '0', 'startupState': '0', 'overviewMode': '0', 'workspaceSwitcherAnimation': '1', 'wsSwitcherMode': '0', 'searchIconSize': '0', 'searchViewScale': '100', 'appGridIconSize': '-1', 'appGridColumns': '0', 'appGridRows': '0', 'appGridFolderIconSize': '-1', 'appGridFolderColumns': '0', 'appGridFolderRows': '0', 'appGridFolderIconGrid': '2', 'appGridContent': '2', 'appGridIncompletePages': 'false', 'appGridOrder': '0', 'appFolderOrder': '0', 'appGridNamesMode': '1', 'appGridActivePreview': 'false', 'appGridFolderCenter': 'false', 'appGridPageWidthScale': '90', 'appGridPageHeightScale': '90', 'appGridSpacing': '12', 'appGridFolderSpacing': '12', 'appGridRememberPage': 'false', 'appFolderRemoveButton': '1', 'appFolderCloseButton': 'true', 'appGridShowPageArrows': 'false', 'searchWindowsOrder': '1', 'searchFuzzy': 'false', 'searchMaxResultsRows': '5', 'searchAppGridMode': '1', 'searchIncludeSettings': 'true', 'dashShowWindowsBeforeActivation': '1', 'dashIconScroll': '1', 'dashIsolateWorkspaces': 'false', 'appMenuForceQuit': 'true', 'appMenuCloseWinsWs': 'true', 'appMenuMoveApp': 'true', 'appMenuWindowTmb': 'true', 'searchWindowsIconScroll': '1', 'panelVisibility': '0', 'panelPosition': '0', 'panelOverviewStyle': '1', 'windowAttentionMode': '0', 'wsSwPopupHPosition': '50', 'wsSwPopupVPosition': '95', 'wsSwPopupMode': '1', 'wsSwitcherWraparound': 'false', 'wsSwitcherIgnoreLast': 'false', 'favoritesNotify': '1', 'notificationPosition': '1', 'osdPosition': '6', 'hotCornerAction': '1', 'hotCornerPosition': '0', 'hotCornerFullscreen': 'true', 'hotCornerRipples': 'true', 'alwaysActivateSelectedWindow': 'false', 'winPreviewSecBtnAction': '3', 'winPreviewMidBtnAction': '1', 'winPreviewShowCloseButton': 'true', 'windowIconClickAction': '1', 'winPreviewHeightCompensation': '50', 'overlayKeyPrimary': '1', 'overlayKeySecondary': '1', 'overviewEscBehavior': '0', 'overviewSortWindows': '0', 'overviewSelectWindow': '0', 'clickEmptyClose': 'false', 'newWindowFocusFix': 'false', 'newWindowMonitorFix': 'false', 'appGridPerformance': 'false', 'highlightingStyle': '1', 'delayStartup': 'false', 'workspaceSwitcherPopupModule': 'true', 'workspaceAnimationModule': 'true', 'workspaceModule': 'true', 'windowManagerModule': 'true', 'windowPreviewModule': 'true', 'windowAttentionHandlerModule': 'true', 'swipeTrackerModule': 'true', 'searchControllerModule': 'true', 'searchModule': 'true', 'panelModule': 'true', 'overlayKeyModule': 'true', 'osdWindowModule': 'true', 'messageTrayModule': 'true', 'layoutModule': 'true', 'dashModule': 'true', 'appFavoritesModule': 'true', 'appDisplayModule': 'true'}
+profile-name-1='GNOME 3 Layout (Vertical WS)'
+profile-name-2='GNOME 4x Layout, Bottom Hot Edge (Horizontal WS)'
+profile-name-3='Top Left Hot Corner Centric (Vertical WS)'
+running-dot-style=1
+search-app-grid-mode=1
+search-bg-brightness=30
+search-controller-module=true
+search-fuzzy=false
+search-icon-size=0
+search-include-settings=true
+search-max-results-rows=5
+search-module=true
+search-view-animation=0
+search-width-scale=100
+search-windows-icon-scroll=1
+search-windows-order=1
+sec-wst-position-adjust=-80
+secondary-ws-preview-scale=95
+secondary-ws-preview-shift=false
+secondary-ws-thumbnail-scale=13
+secondary-ws-thumbnails-position=2
+show-app-icon-position=1
+show-overview-background=1
+show-search-entry=true
+show-ws-preview-bg=false
+show-ws-switcher-bg=true
+show-wst-labels=3
+show-wst-labels-on-hover=false
+smooth-blur-transitions=false
+startup-state=0
+swipe-tracker-module=true
+win-attention-handler-module=true
+win-preview-height-compensation=50
+win-preview-icon-size=1
+win-preview-mid-mouse-btn-action=1
+win-preview-sec-mouse-btn-action=3
+win-preview-show-close-button=true
+win-title-position=0
+window-attention-mode=0
+window-icon-click-action=1
+window-manager-module=true
+window-preview-module=true
+workspace-animation=1
+workspace-animation-module=true
+workspace-module=true
+workspace-switcher-animation=1
+workspace-switcher-popup-module=true
+ws-max-spacing=350
+ws-preview-bg-radius=30
+ws-preview-scale=95
+ws-sw-popup-h-position=50
+ws-sw-popup-mode=1
+ws-sw-popup-v-position=95
+ws-switcher-ignore-last=false
+ws-switcher-mode=0
+ws-switcher-wraparound=false
+ws-thumbnail-scale=13
+ws-thumbnail-scale-appgrid=13
+ws-thumbnails-full=false
+ws-thumbnails-position=1
+wst-position-adjust=-80
