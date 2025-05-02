@@ -13,11 +13,8 @@ General command: `stow -t <directory> <foldername>`
 
 #### Laptop
 
-stow -t ~ bash
-stow -t ~ starship
-stow -t ~ kitty
-stow -t ~ nvim
-sudo stow -t /etc/ keyd
+- stow -t ~ bash starship kitty nvim ideavimrc fastfetch
+- sudo stow -t /etc/ keyd
 
 #### other
 
