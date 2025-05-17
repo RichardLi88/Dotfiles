@@ -106,6 +106,7 @@ fi
 
 # alias to vault
 alias ov='cd ~/Obsidian/Notes'
+alias ovm='cd ~/Obsidian/Notes/Monash'
 
 #yazi set y to call
 function y() {
