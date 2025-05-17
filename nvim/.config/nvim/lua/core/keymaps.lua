@@ -11,6 +11,8 @@ vim.keymap.set({ 'n', 'v' }, '<Space>', '<Nop>', { silent = true })
 -- Allow moving the cursor through wrapped lines with j, k
 vim.keymap.set('n', 'k', "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
 vim.keymap.set('n', 'j', "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
+vim.keymap.set('v', 'k', "v:count == 0 ? 'gk' : 'k'", { expr = true, silent = true })
+vim.keymap.set('v', 'j', "v:count == 0 ? 'gj' : 'j'", { expr = true, silent = true })
 vim.keymap.set('n', '$', "v:count == 0 ? 'g$' : '$'", { expr = true, silent = true })
 vim.keymap.set('n', '0', "v:count == 0 ? 'g0' : '0'", { expr = true, silent = true })
 vim.keymap.set('n', '_', "v:count == 0 ? 'g^' : '^'", { expr = true, silent = true })
@@ -52,9 +54,9 @@ vim.keymap.set('n', '<S-Tab>', ':bprevious<CR>', opts)
 vim.keymap.set('n', '<leader>x', ':Bdelete!<CR>', opts) -- close buffer
 
 -- Window management
-vim.keymap.set('n', '<leader>v', '<C-w>v', opts)     -- split window vertically
-vim.keymap.set('n', '<leader>h', '<C-w>s', opts)     -- split window horizontally
-vim.keymap.set('n', '<leader>se', '<C-w>=', opts)    -- make split windows equal width & height
+vim.keymap.set('n', '<leader>v', '<C-w>v', opts) -- split window vertically
+vim.keymap.set('n', '<leader>h', '<C-w>s', opts) -- split window horizontally
+vim.keymap.set('n', '<leader>se', '<C-w>=', opts) -- make split windows equal width & height
 vim.keymap.set('n', '<leader>c', ':close<CR>', opts) -- close current split window
 
 -- Navigate between splits
@@ -92,7 +94,7 @@ vim.keymap.set('v', '<C-S-c>', '"+y', opts)
 
 -- Buffers
 vim.keymap.set('n', '<leader><Tab>', ':bnext<CR>', opts)
-vim.keymap.set('n', '<leader>x', ':bdelete!<CR>', opts)   -- close buffer
+vim.keymap.set('n', '<leader>x', ':bdelete!<CR>', opts) -- close buffer
 vim.keymap.set('n', '<leader>b', '<cmd> enew <CR>', opts) -- new buffer
 
 --diagnostic keymaps

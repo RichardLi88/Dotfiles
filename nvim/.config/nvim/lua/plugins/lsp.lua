@@ -98,7 +98,7 @@ return {
                     python = {
                         analysis = {
                             ignore = { '*' }, -- Using Ruff
-                            typeCheckingMode = 'on',
+                            typeCheckingMode = 'off',
                         },
                     },
                 },
@@ -134,13 +134,13 @@ return {
 
         require('mason-tool-installer').setup { ensure_installed = ensure_installed }
 
-        require('java').setup {
-            spring_boot_tools = {
-                enable = false,
-            },
-        }
+        -- require('java').setup {
+        --     spring_boot_tools = {
+        --         enable = false,
+        --     },
+        -- }
 
-        require('lspconfig').jdtls.setup {}
+        -- require('lspconfig').jdtls.setup {}
 
         require('mason-lspconfig').setup {
             handlers = {

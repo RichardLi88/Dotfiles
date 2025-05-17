@@ -31,7 +31,7 @@ return {
                     'json',
                     'yaml',
                     'css',
-                    'markdown', -- markdown formatter
+                    -- 'markdown', -- markdown formatter
                     'javascript',
                     'javascriptreact',
                     'typescript',
