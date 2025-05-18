@@ -1,6 +1,6 @@
 {
   "command_timeout": 5,
-  "templates_folder": "Notes/Other/Templates",
+  "templates_folder": "Other/Templates",
   "templates_pairs": [
     [
       "",
@@ -16,7 +16,7 @@
   "folder_templates": [
     {
       "folder": "Notes",
-      "template": "Notes/Other/Templates/Templates, Standard.md"
+      "template": "Other/Templates/Templates, Standard.md"
     },
     {
       "folder": "",

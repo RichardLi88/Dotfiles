@@ -3,7 +3,9 @@
   "baseFontSize": 14,
   "interfaceFontFamily": "Atkinson Hyperlegible",
   "nativeMenus": false,
-  "enabledCssSnippets": ["thicker-vim-cursor"],
+  "enabledCssSnippets": [
+    "thicker-vim-cursor"
+  ],
   "textFontFamily": "Atkinson Hyperlegible",
   "monospaceFontFamily": "FiraCode Mono"
 }
