@@ -6,5 +6,6 @@
   "alwaysUpdateLinks": true,
   "readableLineLength": true,
   "strictLineBreaks": false,
-  "propertiesInDocument": "source"
+  "propertiesInDocument": "source",
+  "showInlineTitle": false
 }

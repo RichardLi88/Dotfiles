@@ -18,5 +18,6 @@
   "toggle-readable-line-length",
   "auto-folder-collapse",
   "custom-note-width",
-  "homepage"
+  "homepage",
+  "obsidian-linter"
 ]
