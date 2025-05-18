@@ -1,0 +1,16 @@
+/* Thicken the block cursor in Vim Normal mode */
+.cm-vim-mode-normal .cm-cursor {
+  border-left: none !important;
+  /* remove thin caret style */
+  width: 14px !important;
+  /* wider block cursor */
+  background-color: var(--text-accent) !important;
+  opacity: 1 !important;
+}
+
+/* Optional: make insert mode cursor thinner (caret style) */
+.cm-vim-mode-insert .cm-cursor {
+  width: 2px !important;
+  background-color: var(--text-accent) !important;
+  border-left: none !important;
+}

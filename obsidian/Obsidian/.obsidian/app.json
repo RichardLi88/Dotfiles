@@ -1,0 +1,10 @@
+{
+  "vimMode": true,
+  "spellcheck": true,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./assets",
+  "alwaysUpdateLinks": true,
+  "readableLineLength": false,
+  "strictLineBreaks": false,
+  "propertiesInDocument": "source"
+}

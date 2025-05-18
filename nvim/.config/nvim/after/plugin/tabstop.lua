@@ -19,8 +19,8 @@ vim.api.nvim_create_autocmd('FileType', {
 vim.api.nvim_create_autocmd({ 'BufRead', 'BufNewFile' }, {
     pattern = '*.md',
     callback = function()
-        vim.bo.tabstop = 2
-        vim.bo.shiftwidth = 2
+        vim.bo.tabstop = 4
+        vim.bo.shiftwidth = 4
         vim.bo.expandtab = true
     end,
 })
