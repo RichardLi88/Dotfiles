@@ -105,8 +105,8 @@ if [ -f ~/.bash_aliases ]; then
 fi
 
 # alias to vault
-alias ov='cd ~/Obsidian/Notes'
-alias ovm='cd ~/Obsidian/Notes/Monash'
+alias ov='cd ~/Obsidian/'
+alias ovm='cd ~/Obsidian/Monash'
 
 #yazi set y to call
 function y() {
