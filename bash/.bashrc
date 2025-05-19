@@ -108,6 +108,9 @@ fi
 alias ov='cd ~/Obsidian/'
 alias ovm='cd ~/Obsidian/Monash'
 
+#for yazi
+export EDITOR=nvim
+
 #yazi set y to call
 function y() {
     local tmp="$(mktemp -t "yazi-cwd.XXXXXX")" cwd
@@ -117,8 +120,6 @@ function y() {
     fi
     rm -f -- "$tmp"
 }
-#nvim to be default editor
-export EDITOR=nvim
 
 # enable programmable completion features (you don't need to enable
 # this, if it's already enabled in /etc/bash.bashrc and /etc/profile

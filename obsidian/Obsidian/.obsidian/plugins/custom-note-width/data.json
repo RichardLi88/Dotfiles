@@ -1,7 +1,7 @@
 {
-  "widthPercentage": 80,
+  "widthPercentage": 85,
   "sliderWidth": 100,
-  "defaultNoteWidth": 80,
+  "defaultNoteWidth": 85,
   "yamlKey": "custom-width",
   "enableSlider": true,
   "enableTextInput": true,

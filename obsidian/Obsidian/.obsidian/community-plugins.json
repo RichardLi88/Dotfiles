@@ -18,5 +18,6 @@
   "homepage",
   "obsidian-linter",
   "toggle-readable-line-length",
-  "auto-folder-collapse"
+  "auto-folder-collapse",
+  "obsidian-excalidraw-plugin"
 ]

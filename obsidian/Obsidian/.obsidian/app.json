@@ -7,5 +7,6 @@
   "readableLineLength": true,
   "strictLineBreaks": false,
   "propertiesInDocument": "source",
-  "showInlineTitle": false
+  "showInlineTitle": false,
+  "trashOption": "local"
 }

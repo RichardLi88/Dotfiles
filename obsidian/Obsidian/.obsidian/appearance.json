@@ -4,7 +4,9 @@
   "interfaceFontFamily": "Atkinson Hyperlegible",
   "nativeMenus": false,
   "enabledCssSnippets": [
-    "thicker-vim-cursor"
+    "thicker-vim-cursor",
+    "dashboard",
+    "dashboard-readable-line-length"
   ],
   "textFontFamily": "Atkinson Hyperlegible",
   "monospaceFontFamily": "FiraCode Mono"
