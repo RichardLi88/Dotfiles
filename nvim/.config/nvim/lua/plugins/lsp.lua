@@ -2,7 +2,7 @@ return {
     'neovim/nvim-lspconfig',
     dependencies = {
         { 'williamboman/mason.nvim', config = true },
-        { 'j-hui/fidget.nvim', opts = {} },
+        { 'j-hui/fidget.nvim',       opts = {} },
         'williamboman/mason-lspconfig.nvim',
         'WhoIsSethDaniel/mason-tool-installer.nvim',
         'hrsh7th/cmp-nvim-lsp',
@@ -89,7 +89,11 @@ return {
         local servers = {
             clangd = {},
             ts_ls = {}, -- tsserver is deprecated
-            ruff = {},
+            ruff = {
+                settings = {
+                    organizeImports = false,
+                },
+            },
             pyright = {
                 settings = {
                     pyright = {
