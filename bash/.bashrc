@@ -132,6 +132,9 @@ if ! shopt -oq posix; then
     fi
 fi
 
+#Neovim path
+export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
+
 export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
 eval "$(starship init bash)"
 
