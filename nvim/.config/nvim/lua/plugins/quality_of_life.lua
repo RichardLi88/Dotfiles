@@ -2,9 +2,7 @@ return {
     {
         -- High-performance color highlighter
         'norcalli/nvim-colorizer.lua',
-        config = function()
-            require('colorizer').setup()
-        end,
+        opts = {},
     },
     {
         -- Autoclose parentheses, brackets, quotes, etc.
@@ -14,6 +12,7 @@ return {
         opts = {},
     },
     {
+        -- auto add closing tags for html
         'windwp/nvim-ts-autotag',
         config = function()
             require('nvim-ts-autotag').setup {
