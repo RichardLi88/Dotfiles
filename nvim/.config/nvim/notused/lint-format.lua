@@ -5,7 +5,7 @@ return {
     },
     config = function()
         local null_ls = require 'null-ls'
-        local formatting = null_ls.builtins.formatting   -- to setup formatters
+        local formatting = null_ls.builtins.formatting -- to setup formatters
         local diagnostics = null_ls.builtins.diagnostics -- to setup linters
 
         local sources = {
@@ -23,12 +23,6 @@ return {
                     'typescriptreact',
                 },
             },
-            formatting.clang_format.with {
-                filetypes = {
-                    'c',
-                    'c++',
-                },
-            },
             formatting.stylua,
             formatting.shfmt.with { args = { '-i', '4' } },
             require('none-ls.formatting.ruff').with { extra_args = { '--extend-select', 'I', '--ignore=F401' } },
@@ -37,9 +31,11 @@ return {
 
         local augroup = vim.api.nvim_create_augroup('LspFormatting', {})
         null_ls.setup {
+
             -- debug = true, -- Enable debug mode. Inspect logs with :NullLsLog.
             sources = sources,
             vim.keymap.set('n', '<leader>fm', vim.lsp.buf.format, {}),
+
             -- you can reuse a shared lspconfig on_attach callback here
             on_attach = function(client, bufnr)
                 if client.supports_method 'textDocument/formatting' then

@@ -33,5 +33,4 @@ return {
         --comment out lines
         'tpope/vim-commentary',
     },
-    -- autocomplete command line
 }

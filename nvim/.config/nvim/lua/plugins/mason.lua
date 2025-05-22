@@ -1,40 +1,41 @@
 return {
-  {
-    'williamboman/mason.nvim',
-    config = function()
-      require('mason').setup()
-    end,
-  },
-  {
-    'WhoIsSethDaniel/mason-tool-installer.nvim',
-    config = function()
-      require('mason-tool-installer').setup {
-        ensure_installed = {
-          -- lsp's
+    {
+        'williamboman/mason.nvim',
+        opts = {},
+    },
+    {
+        'WhoIsSethDaniel/mason-tool-installer.nvim',
+        opts = {
 
-          'typescript-language-server',
-          'bash-language-server',
-          'lua-language-server',
-          'yaml-language-server',
-          'dockerfile-language-server',
-          'basedpyright',
-          'clangd',
-          'css-lsp',
-          'sqlls',
-          'html-lsp',
+            ensure_installed = {
+                -- lsp's
 
-          -- formatters and linters
+                'typescript-language-server',
+                'bash-language-server',
+                'lua-language-server',
+                'yaml-language-server',
+                'dockerfile-language-server',
+                'basedpyright',
+                'clangd',
+                'json-lsp',
+                'css-lsp',
+                'cssmodules-language-server',
+                'sqlls',
+                'html-lsp',
 
-          'prettier',               -- ts/js formatter
-          'stylua',                 -- lua formatter
-          'clang-format',           -- c/c++ formatter
-          'eslint_d',               -- ts/js linter
-          'shfmt',                  -- Shell formatter
-          'ruff',                   -- Python linter and formatter
+                -- formatters and linters
+
+                'prettierd', --ts/js formatter
+                'prettier', -- ts/js formatter
+                'stylua', -- lua formatter
+                'shfmt', -- Shell formatter
+
+                'ruff', -- Python linter and formatter
+
+                'eslint_d', -- ts/js linter
+            },
+            auto_update = true,
+            run_on_start = true,
         },
-        auto_update = true,
-        run_on_start = true,
-      }
-    end,
-  },
+    },
 }

@@ -4,7 +4,6 @@ return {
 
     version = '1.*',
     opts = {
-
         keymap = {
             preset = 'default',
         },
@@ -38,7 +37,7 @@ return {
                         },
                     },
                     columns = {
-                        { 'label',     'label_description', gap = 1 },
+                        { 'label', 'label_description', gap = 1 },
                         { 'kind_icon', 'kind' },
                     },
                 },

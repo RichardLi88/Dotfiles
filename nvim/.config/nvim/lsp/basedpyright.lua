@@ -1,3 +1,4 @@
+---@type vim.lsp.Config
 return {
     cmd = { 'basedpyright-langserver', '--stdio' },
     filetypes = { 'python' },
@@ -15,13 +16,16 @@ return {
             disableOrganiseImports = true,
             typeCheckingMode = 'basic',
             analysis = {
-                diagnosticSeverityOverrides = {
-                    reportAttributeAccessIssue = false,
-                },
-                autoSearchPaths = true,
-                useLibraryCodeForTypes = true,
-                diagnosticMode = 'openFilesOnly',
+                ignore = { '*' },
             },
         },
     },
 }
+
+-- -- for analysis
+-- diagnosticSeverityOverrides = {
+--     reportAttributeAccessIssue = false,
+-- },
+-- autoSearchPaths = true,
+-- useLibraryCodeForTypes = true,
+-- diagnosticMode = 'openFilesOnly',
