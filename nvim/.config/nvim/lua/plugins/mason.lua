@@ -29,6 +29,7 @@ return {
                 'prettier', -- ts/js formatter
                 'stylua', -- lua formatter
                 'shfmt', -- Shell formatter
+                'google-java-format', -- java formatter
 
                 'ruff', -- Python linter and formatter
 

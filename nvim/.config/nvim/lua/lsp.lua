@@ -80,9 +80,5 @@ vim.api.nvim_create_autocmd('LspAttach', {
         nmap('<leader>lh', function()
             vim.lsp.inlay_hint.enable(not vim.lsp.inlay_hint.is_enabled())
         end, 'Toggle inlay hints')
-
-        vim.api.nvim_buf_create_user_command(args.buf, 'Fmt', function(_)
-            vim.lsp.buf.format()
-        end, { desc = 'Format current buffer with LSP' })
     end,
 })
