@@ -23,6 +23,7 @@ return {
                     '.stfolder',
                     '.git',
                     '^%..*cache.*',
+                    'node_modules',
                 },
                 never_show_by_pattern = {
                     '.*cache*',
