@@ -60,12 +60,12 @@ vim.api.nvim_create_autocmd({ 'LspAttach' }, {
         local telescope = require 'telescope.builtin'
         nmap('gh', vim.lsp.buf.hover, 'Open hover')
         nmap('gD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
-        nmap('gr', vim.lsp.buf.references, 'References')
+        nmap('gr', vim.lsp.buf.references, '[G]oto [R]eferences')
+        nmap('gI', vim.lsp.buf.implementation, '[G]oto [I]mplementation')
+        nmap('ca', vim.lsp.buf.code_action, '[C]ode [A]ction')
+        nmap('gd', vim.lsp.buf.definition, '[G]oto [D]efinition')
         nmap('<leader>ds', telescope.lsp_document_symbols, '[D]ocument [S]ymbols')
         nmap('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
-        nmap('<leader>ca', vim.lsp.buf.code_action, 'Code action')
-        nmap('<leader>gd', vim.lsp.buf.definition, '[G]oto [D]efinition')
-        nmap('<leader>gI', vim.lsp.buf.implementation, '[G]oto [I]mplementation')
         -- nmap('<leader>D', telescope.lsp_type_definitions, 'Type [D]efinition')
 
         -- Diagnostics
