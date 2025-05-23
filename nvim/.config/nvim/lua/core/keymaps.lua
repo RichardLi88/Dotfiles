@@ -52,7 +52,8 @@ vset('n', '<Right>', ':vertical resize +2<CR>', opts)
 -- Buffers
 vset('n', '<Tab>', ':bnext<CR>', opts)
 vset('n', '<S-Tab>', ':bprevious<CR>', opts)
-vset('n', '<leader>x', ':Bdelete!<CR>', opts) -- close buffer
+vset('n', '<leader>x', ':bdelete!<CR>', opts) -- close buffer
+vset('n', '<leader>b', '<cmd> enew <CR>', opts) -- new buffer
 
 -- Window management
 vset('n', '<leader>v', '<C-w>v', opts) -- split window vertically
@@ -73,12 +74,6 @@ vset('v', '<Tab>', '>gv', opts)
 -- Toggle Neotree
 vset('n', '<C-;>', ':Neotree toggle<CR>', opts)
 
---jump to end/start of line
-vset('i', '<A-H>', '<Esc>^i', opts)
-vset('i', '<A-L>', '<Esc>$a', opts)
-vset('n', '<A-H>', '^', opts)
-vset('n', '<A-L>', '$', opts)
-
 --move to the right/left in insert mode
 vset('i', '<A-l>', '<Right>', opts)
 vset('i', '<A-h>', '<Left>', opts)
@@ -93,29 +88,14 @@ vset('v', 'p', '"_dP', opts)
 --copy and paste in visual
 vset('v', '<C-S-c>', '"+y', opts)
 
--- Buffers
-vset('n', '<leader><Tab>', ':bnext<CR>', opts)
-vset('n', '<leader>x', ':bdelete!<CR>', opts) -- close buffer
-vset('n', '<leader>b', '<cmd> enew <CR>', opts) -- new buffer
-
---diagnostic keymaps
-vset('n', '[d', vim.diagnostic.goto_prev, { desc = 'Go to previous diagnostic message' })
-vset('n', ']d', vim.diagnostic.goto_next, { desc = 'Go to next diagnostic message' })
-vset('n', '<leader>d', vim.diagnostic.open_float, { desc = 'Open floating diagnostic message' })
-vset('n', '<leader>q', vim.diagnostic.setloclist, { desc = 'Open diagnostics list' })
-
 -- -- Shift tab to go back in insert mode
--- vset('i', '<S-Tab>', '<C-d>', opts, { noremap = true })
+vset('i', '<S-Tab>', '<BS>', opts)
 
 -- visual mode copy stay highlighted
 vset('v', 'y', '"+y', opts)
 
 -- remove highlighting
 vset('n', '<leader>/', ':noh<CR>', opts)
-
--- go back to end of last line
-vset('i', '<A-;>', '<Esc>k$a', opts)
-vset('n', '<A-;>', 'k$', opts)
 
 -- copy line to next line
 vset('i', '<A-J>', '<ESC>yypa', opts)

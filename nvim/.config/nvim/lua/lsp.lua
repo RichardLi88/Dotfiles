@@ -41,7 +41,7 @@ vim.diagnostic.config {
     },
 }
 
-vim.api.nvim_create_autocmd('LspAttach', {
+vim.api.nvim_create_autocmd({ 'LspAttach' }, {
     desc = 'LSP actions',
     callback = function(args)
         local client = assert(vim.lsp.get_client_by_id(args.data.client_id))
@@ -54,26 +54,29 @@ vim.api.nvim_create_autocmd('LspAttach', {
             if desc then
                 desc = 'LSP: ' .. desc
             end
-            vim.keymap.set('n', keys, func, { buffer = args.buf, noremap = true, silent = true, desc = desc })
+            vim.keymap.set({ 'n', 'x' }, keys, func, { buffer = args.buf, noremap = true, silent = true, desc = desc })
         end
 
-        nmap('K', vim.lsp.buf.hover, 'Open hover')
-        nmap('<leader>D', require('telescope.builtin').lsp_type_definitions, 'Type [D]efinition')
-        nmap('<leader>ds', require('telescope.builtin').lsp_document_symbols, '[D]ocument [S]ymbols')
-        nmap('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
+        local telescope = require 'telescope.builtin'
+        nmap('gh', vim.lsp.buf.hover, 'Open hover')
         nmap('gD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
         nmap('gr', vim.lsp.buf.references, 'References')
+        nmap('<leader>ds', telescope.lsp_document_symbols, '[D]ocument [S]ymbols')
+        nmap('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
         nmap('<leader>ca', vim.lsp.buf.code_action, 'Code action')
         nmap('<leader>gd', vim.lsp.buf.definition, '[G]oto [D]efinition')
         nmap('<leader>gI', vim.lsp.buf.implementation, '[G]oto [I]mplementation')
+        -- nmap('<leader>D', telescope.lsp_type_definitions, 'Type [D]efinition')
 
-        -- Diagnostic
-        nmap('dn', function()
-            vim.diagnostic.jump { count = 1, float = true }
-        end, 'Goto next diagnostic')
-        nmap('dN', function()
+        -- Diagnostics
+        nmap('[d', function()
             vim.diagnostic.jump { count = -1, float = true }
         end, 'Goto prev diagnostic')
+        nmap(']d', function()
+            vim.diagnostic.jump { count = 1, float = true }
+        end, 'Goto next diagnostic')
+
+        nmap('<leader>d', vim.diagnostic.open_float, 'Open floating diagnostic message')
         nmap('<leader>q', vim.diagnostic.setloclist, 'Open diagnostics list')
 
         -- inlay hints
