@@ -1,9 +1,9 @@
 return {
     'folke/noice.nvim',
+    cond = not vim.g.vscode,
     event = 'VeryLazy',
     dependencies = {
         'MunifTanjim/nui.nvim',
-        'rcarriga/nvim-notify',
     },
     opts = {
         lsp = {
@@ -18,15 +18,6 @@ return {
             long_message_to_split = true,
             inc_rename = true,
             lsp_doc_border = true,
-        },
-        routes = {
-            {
-                filter = {
-                    event = 'notify',
-                    find = 'No information available',
-                },
-                opts = { skip = true },
-            },
         },
     },
 }
