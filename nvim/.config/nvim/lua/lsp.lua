@@ -2,16 +2,8 @@ local lsp_files = {}
 local lsp_dir = vim.fn.stdpath 'config' .. '/lsp/'
 
 for _, file in ipairs(vim.fn.globpath(lsp_dir, '*.lua', false, true)) do
-    local f = io.open(file, 'r')
-    local first_line = f and f:read '*l' or ''
-    if f then
-        f:close()
-    end
-    -- Only include the file if it doesn't start with "-- disable"
-    if not first_line:match '^%-%- disable' then
-        local name = vim.fn.fnamemodify(file, ':t:r') -- `:t` gets filename, `:r` removes extension
-        table.insert(lsp_files, name)
-    end
+    local name = vim.fn.fnamemodify(file, ':t:r') -- `:t` gets filename, `:r` removes extension
+    table.insert(lsp_files, name)
 end
 
 vim.lsp.enable(lsp_files)
@@ -69,14 +61,14 @@ vim.api.nvim_create_autocmd({ 'LspAttach' }, {
         -- nmap('<leader>D', telescope.lsp_type_definitions, 'Type [D]efinition')
 
         -- Diagnostics
-        nmap('[d', function()
+        nmap('<leader>dN', function()
             vim.diagnostic.jump { count = -1, float = true }
         end, 'Goto prev diagnostic')
-        nmap(']d', function()
+        nmap('<leader>dn', function()
             vim.diagnostic.jump { count = 1, float = true }
         end, 'Goto next diagnostic')
 
-        nmap('<leader>d', vim.diagnostic.open_float, 'Open floating diagnostic message')
+        nmap('<leader>dm', vim.diagnostic.open_float, 'Open floating diagnostic message')
         nmap('<leader>q', vim.diagnostic.setloclist, 'Open diagnostics list')
 
         -- inlay hints

@@ -22,6 +22,7 @@ return {
                 'cssmodules-language-server',
                 'sqlls',
                 'html-lsp',
+                'jdtls',
 
                 -- formatters and linters
 
