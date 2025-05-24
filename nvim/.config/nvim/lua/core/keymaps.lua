@@ -109,3 +109,9 @@ vset('v', 'K', ":m '<-2<CR>gv=gv", opts)
 
 -- paste over lines keep same copy
 vset('x', '<leader>p', '"_dp')
+
+-- Easier window navigation
+vim.keymap.set('n', '<A-h>', '<C-w>h', opts)
+vim.keymap.set('n', '<A-j>', '<C-w>j', opts)
+vim.keymap.set('n', '<A-k>', '<C-w>k', opts)
+vim.keymap.set('n', '<A-l>', '<C-w>l', opts)
