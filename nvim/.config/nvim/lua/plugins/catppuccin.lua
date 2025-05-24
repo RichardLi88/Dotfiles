@@ -5,7 +5,7 @@ return {
     opts = {
 
         term_colors = true,
-        transparent_background = true,
+        transparent_background = false,
         dim_inactive = {
             enabled = false, -- dims the background color of inactive window
             percentage = 0.15, -- percentage of the shade to apply to the inactive window
