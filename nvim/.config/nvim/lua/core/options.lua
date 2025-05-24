@@ -14,3 +14,4 @@ vim.o.termguicolors = true
 vim.o.scrolloff = 5
 vim.o.sidescrolloff = 20
 vim.o.undofile = true
+vim.o.conceallevel = 1

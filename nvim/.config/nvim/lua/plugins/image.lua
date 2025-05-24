@@ -8,11 +8,21 @@ return {
             markdown = {
                 only_render_image_at_cursor = true,
                 resolve_image_path = function(document_path, image_path, fallback)
-                    local working_dir = vim.fn.getcwd()
-                    -- Format image path for Obsidian notes
-                    if working_dir:find '~/Obsidian' then
-                        return working_dir .. '/assets/' .. image_path
+                    local vault_dir = '/home/richard/Obsidian/'
+                    -- Format path for Obsidian vault
+                    if document_path:find(vault_dir, 1, true) then
+                        local path_to_check = vault_dir .. '/' .. image_path
+                        if vim.fn.file_readable(path_to_check) == 1 then
+                            return path_to_check
+                        end
                     end
+
+                    local path_to_check = vault_dir .. '/assets/' .. image_path
+
+                    if vim.fn.file_readable(path_to_check) == 1 then
+                        return path_to_check
+                    end
+
                     return fallback(document_path, image_path)
                 end,
             },

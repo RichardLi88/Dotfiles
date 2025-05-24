@@ -14,5 +14,13 @@ return {
             },
         },
         disable_frontmatter = true,
+        attachments = {
+            img_folder = 'assets/',
+        },
     },
+    config = function(_, opts)
+        local obsidian = require 'obsidian'
+        vim.keymap.set('n', '<leader>p', '<cmd>ObsidianPasteImg<CR>', { desc = 'Paste Image', silent = true, noremap = true })
+        obsidian.setup(opts)
+    end,
 }
