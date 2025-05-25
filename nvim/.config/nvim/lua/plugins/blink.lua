@@ -42,6 +42,7 @@ return {
         },
         sources = {
             default = { 'lsp', 'path', 'snippets', 'buffer' },
+            lua = { inherit_defaults = true },
         },
         fuzzy = { implementation = 'prefer_rust_with_warning' },
         cmdline = {

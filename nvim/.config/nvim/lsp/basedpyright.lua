@@ -21,11 +21,3 @@ return {
         },
     },
 }
-
--- -- for analysis
--- diagnosticSeverityOverrides = {
---     reportAttributeAccessIssue = false,
--- },
--- autoSearchPaths = true,
--- useLibraryCodeForTypes = true,
--- diagnosticMode = 'openFilesOnly',
