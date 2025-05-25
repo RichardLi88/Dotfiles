@@ -5,7 +5,6 @@ return {
         'nvim-lua/plenary.nvim',
         'nvim-tree/nvim-web-devicons',
         'MunifTanjim/nui.nvim',
-        { '3rd/image.nvim', opts = {} },
     },
     lazy = false,
     ---@module "neo-tree"
@@ -21,8 +20,8 @@ return {
                 hide_hidden = true, -- windows only
                 never_show = {
                     '.stfolder',
+                    '__pycache__',
                     '.git',
-                    '^%..*cache.*',
                     'node_modules',
                 },
                 never_show_by_pattern = {
