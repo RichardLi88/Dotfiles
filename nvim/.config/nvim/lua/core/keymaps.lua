@@ -74,14 +74,6 @@ vset('v', '<Tab>', '>gv', opts)
 -- Toggle Neotree
 vset('n', '<C-;>', ':Neotree toggle<CR>', opts)
 
---move to the right/left in insert mode
-vset('i', '<A-l>', '<Right>', opts)
-vset('i', '<A-h>', '<Left>', opts)
-
---move up/down in insert mode
-vset('i', '<A-j>', '<Down>', opts)
-vset('i', '<A-k>', '<Up>', opts)
-
 --keep last copied(yanked)
 vset('v', 'p', '"_dP', opts)
 
@@ -97,21 +89,9 @@ vset('v', 'y', '"+y', opts)
 -- remove highlighting
 vset('n', '<leader>/', ':noh<CR>', opts)
 
--- copy line to next line
-vset('i', '<A-J>', '<ESC>yypa', opts)
-vset('i', '<A-K>', '<ESC>yyPa', opts)
-vset('n', '<A-J>', 'yyp', opts)
-vset('n', '<A-K>', 'yyp', opts)
-
 -- move lines
 vset('v', 'J', ":m '>+1<CR>gv=gv", opts)
 vset('v', 'K', ":m '<-2<CR>gv=gv", opts)
 
 -- paste over lines keep same copy
 vset('x', '<leader>p', '"_dp')
-
--- Easier window navigation
-vim.keymap.set('n', '<A-h>', '<C-w>h', opts)
-vim.keymap.set('n', '<A-j>', '<C-w>j', opts)
-vim.keymap.set('n', '<A-k>', '<C-w>k', opts)
-vim.keymap.set('n', '<A-l>', '<C-w>l', opts)
