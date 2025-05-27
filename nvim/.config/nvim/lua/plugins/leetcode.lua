@@ -7,7 +7,7 @@ return {
         'MunifTanjim/nui.nvim',
     },
     opts = {
-        ---@type lc.lang
         lang = '"python3"',
+        image_support = true,
     },
 }

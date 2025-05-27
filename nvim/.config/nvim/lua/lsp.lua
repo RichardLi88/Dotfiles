@@ -49,14 +49,12 @@ vim.api.nvim_create_autocmd({ 'LspAttach' }, {
             vim.keymap.set({ 'n', 'x' }, keys, func, { buffer = args.buf, noremap = true, silent = true, desc = desc })
         end
 
-        local telescope = require 'telescope.builtin'
         nmap('gh', vim.lsp.buf.hover, 'Open hover')
         nmap('gD', vim.lsp.buf.declaration, '[G]oto [D]eclaration')
         nmap('gr', vim.lsp.buf.references, '[G]oto [R]eferences')
         nmap('gI', vim.lsp.buf.implementation, '[G]oto [I]mplementation')
         nmap('ca', vim.lsp.buf.code_action, '[C]ode [A]ction')
         nmap('gd', vim.lsp.buf.definition, '[G]oto [D]efinition')
-        nmap('<leader>ds', telescope.lsp_document_symbols, '[D]ocument [S]ymbols')
         nmap('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
         -- nmap('<leader>D', telescope.lsp_type_definitions, 'Type [D]efinition')
 
@@ -67,7 +65,6 @@ vim.api.nvim_create_autocmd({ 'LspAttach' }, {
         nmap('<leader>dn', function()
             vim.diagnostic.jump { count = 1, float = true }
         end, 'Goto next diagnostic')
-
         nmap('<leader>dm', vim.diagnostic.open_float, 'Open floating diagnostic message')
         nmap('<leader>q', vim.diagnostic.setloclist, 'Open diagnostics list')
 

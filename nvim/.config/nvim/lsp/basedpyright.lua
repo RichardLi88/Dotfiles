@@ -14,7 +14,7 @@ return {
     settings = {
         basedpyright = {
             disableOrganiseImports = true,
-            typeCheckingMode = 'basic',
+            diagnosticMode = 'openFilesOnly',
             analysis = {
                 ignore = { '*' },
             },
