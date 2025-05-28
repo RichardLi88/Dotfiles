@@ -11,12 +11,12 @@
   "obsidian-minimal-settings",
   "obsidian-vimrc-support",
   "templater-obsidian",
-  "image-classify-paste",
   "obsidian-paste-image-rename",
   "custom-note-width",
   "homepage",
   "obsidian-linter",
   "auto-folder-collapse",
   "obsidian-languagetool-plugin",
-  "omnisearch"
+  "omnisearch",
+  "image-classify-paste"
 ]

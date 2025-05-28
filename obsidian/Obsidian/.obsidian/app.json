@@ -2,11 +2,14 @@
   "vimMode": true,
   "spellcheck": true,
   "newFileLocation": "current",
-  "attachmentFolderPath": "./assets",
+  "attachmentFolderPath": "assets",
   "alwaysUpdateLinks": true,
   "readableLineLength": true,
   "strictLineBreaks": false,
   "propertiesInDocument": "source",
   "showInlineTitle": false,
-  "trashOption": "local"
+  "trashOption": "local",
+  "useMarkdownLinks": false,
+  "newLinkFormat": "shortest",
+  "showUnsupportedFiles": true
 }

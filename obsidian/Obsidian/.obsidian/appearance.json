@@ -6,7 +6,8 @@
   "enabledCssSnippets": [
     "thicker-vim-cursor",
     "dashboard",
-    "dashboard-readable-line-length"
+    "dashboard-readable-line-length",
+    "title"
   ],
   "textFontFamily": "Atkinson Hyperlegible",
   "monospaceFontFamily": "FiraCode Mono"
