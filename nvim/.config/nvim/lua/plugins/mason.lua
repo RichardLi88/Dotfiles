@@ -35,6 +35,9 @@ return {
                 'ruff', -- Python linter and formatter
 
                 'eslint_d', -- ts/js linter
+
+                -- debuggers
+                'debugpy',
             },
             auto_update = true,
             run_on_start = true,

@@ -8,7 +8,7 @@ return {
             '<leader>fm',
             function()
                 require('conform').format { async = true }
-                vim.notify('Formatting with Conform!', vim.log.levels.INFO)
+                vim.notify('Formatting!', vim.log.levels.INFO)
             end,
             mode = '',
             desc = 'Format buffer',

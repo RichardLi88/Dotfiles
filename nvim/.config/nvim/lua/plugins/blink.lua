@@ -14,6 +14,7 @@ return {
             menu = {
                 auto_show = true,
                 draw = {
+                    padding = 1,
                     components = {
                         kind_icon = {
                             text = function(ctx)
@@ -34,8 +35,8 @@ return {
                         },
                     },
                     columns = {
-                        { 'label', 'label_description', gap = 1 },
-                        { 'kind_icon', 'kind' },
+                        { 'kind_icon', 'label', 'label_description', gap = 1 },
+                        { 'kind' },
                     },
                 },
             },
@@ -48,6 +49,9 @@ return {
         cmdline = {
             keymap = { preset = 'inherit' },
             completion = { menu = { auto_show = true } },
+        },
+        signature = {
+            window = { border = 'single' },
         },
     },
     opts_extend = { 'sources.default' },
