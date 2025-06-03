@@ -20,6 +20,12 @@ return {
         },
         routes = {
             {
+                view = 'notify',
+                filter = {
+                    event = 'msg_showmode',
+                },
+            },
+            {
                 filter = {
                     event = 'notify',
                     find = 'No information available',
