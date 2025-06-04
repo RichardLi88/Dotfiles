@@ -7,6 +7,6 @@ return {
         bigfile = { enabled = true },
         indent = { enabled = true },
         picker = { enabled = true },
-        scroll = { enabled = true },
+        quickfile = { enabled = true },
     },
 }

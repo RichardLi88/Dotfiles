@@ -13,11 +13,20 @@ return {
     },
     settings = {
         basedpyright = {
-            disableOrganiseImports = true,
-            diagnosticMode = 'openFilesOnly',
+            disableOrganizeImports = true,
+            typeCheckingMode = 'basic',
+        },
+        python = {
             analysis = {
                 ignore = { '*' },
             },
         },
     },
+    on_attach = function(client, _)
+        -- Disable diagnostics from basedpyright
+        if client.name == 'basedpyright' then
+            client.handlers['textDocument/publishDiagnostics'] = function() end
+            vim.notify('Disabled diagnostics for BasedPyright', vim.log.levels.INFO)
+        end
+    end,
 }

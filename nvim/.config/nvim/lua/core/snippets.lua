@@ -11,7 +11,7 @@ vim.diagnostic.config {
     underline = false,
     update_in_insert = true,
     float = {
-        source = 'always',
+        source = true,
     },
     -- Make diagnostic background transparent
     on_ready = function()

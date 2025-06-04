@@ -56,7 +56,6 @@ vim.api.nvim_create_autocmd({ 'LspAttach' }, {
         nmap('ca', vim.lsp.buf.code_action, '[C]ode [A]ction')
         nmap('gd', vim.lsp.buf.definition, '[G]oto [D]efinition')
         nmap('<leader>rn', vim.lsp.buf.rename, '[R]e[n]ame')
-        -- nmap('<leader>D', telescope.lsp_type_definitions, 'Type [D]efinition')
 
         -- Diagnostics
         nmap('<leader>dN', function()
