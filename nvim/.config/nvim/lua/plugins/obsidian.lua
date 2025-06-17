@@ -17,6 +17,9 @@ return {
         attachments = {
             img_folder = 'assets/',
         },
+        ui = {
+            enable = false,
+        },
     },
     config = function(_, opts)
         local obsidian = require 'obsidian'
