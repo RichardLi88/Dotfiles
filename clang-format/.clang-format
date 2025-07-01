@@ -1,0 +1,18 @@
+# .clang-format
+
+BasedOnStyle: LLVM
+IndentWidth: 4
+TabWidth: 4
+UseTab: Never
+
+# Optional but common preferences
+BreakBeforeBraces: Allman
+AllowShortFunctionsOnASingleLine: Inline
+ColumnLimit: 100
+SpacesBeforeTrailingComments: 1
+SpaceAfterCStyleCast: true
+SortIncludes: true
+IncludeBlocks: Preserve
+ReflowComments: true
+AlignConsecutiveAssignments: true
+AlignConsecutiveDeclarations: true
