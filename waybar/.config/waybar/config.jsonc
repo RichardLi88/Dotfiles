@@ -16,7 +16,7 @@
     "all_monitors": true
   },
   "clock": {
-    "format": "<span foreground='#b4befe'>   </span>{:%a %d %H:%M}",
+    "format": "<span foreground='#b4befe'>  </span>{:%a %d %H:%M}",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>"
   },
   "battery": {
@@ -48,7 +48,7 @@
     "tooltip-format-wifi": "Signal Strength: {signalStrength}%"
   },
   "pulseaudio": {
-    "format": "{icon}  {volume}%",
+    "format": "{icon} {volume}%",
     "format-muted": "",
     "format-icons": {
       "default": [
