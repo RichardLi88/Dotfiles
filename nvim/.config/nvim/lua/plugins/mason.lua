@@ -16,7 +16,6 @@ return {
                 'yaml-language-server',
                 'dockerfile-language-server',
                 'basedpyright',
-                'clangd',
                 'json-lsp',
                 'css-lsp',
                 'cssmodules-language-server',
@@ -26,15 +25,15 @@ return {
 
                 -- formatters and linters
 
-                'prettierd', --ts/js formatter
-                'prettier', -- ts/js formatter
-                'stylua', -- lua formatter
-                'shfmt', -- Shell formatter
+                'prettierd',          --ts/js formatter
+                'prettier',           -- ts/js formatter
+                -- 'stylua',             -- lua formatter
+                'shfmt',              -- Shell formatter
                 'google-java-format', -- java formatter
 
-                'ruff', -- Python linter and formatter
+                'ruff',               -- Python linter and formatter
 
-                'eslint_d', -- ts/js linter
+                'eslint_d',           -- ts/js linter
 
                 -- debuggers
                 'debugpy',

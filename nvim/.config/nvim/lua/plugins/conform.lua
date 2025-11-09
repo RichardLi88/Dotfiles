@@ -16,7 +16,7 @@ return {
     },
     opts = {
         formatters_by_ft = {
-            lua = { 'stylua' },
+            -- lua = { 'stylua' },
             javascript = { 'prettierd', 'prettier', stop_after_first = true },
             typescript = { 'prettierd', 'prettier', stop_after_first = true },
             javascriptreact = { 'prettierd', 'prettier', stop_after_first = true },
@@ -26,7 +26,7 @@ return {
             yaml = { 'prettierd', 'prettier', stop_after_first = true },
             json = { 'prettierd', 'prettier', stop_after_first = true },
             markdown = { 'prettier', stop_after_first = true },
-            java = { 'google-java-format' },
+            -- java = { 'google-java-format' },
         },
         default_format_opts = {
             lsp_format = 'fallback',
