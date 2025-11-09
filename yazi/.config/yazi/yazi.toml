@@ -1,0 +1,18 @@
+[general]
+show_hidden = true         # Show hidden files
+preview = true             # Enable file preview
+sort = "modified_desc"     # Sort files by modified date descending
+open_with_nvim = true      # Open files with Neovim
+
+[ui]
+theme = "catppuccin-mocha"  # Theme for Yazi UI
+show_icons = true            # Show file icons
+columns = 2                  # Number of columns in directory view
+border = "rounded"           # Rounded border style
+highlight_selection = "cyan" # Highlight color for selected item
+
+[opener]
+# Command to open files (uses Neovim by default)
+edit = [
+	{ run = 'nvim "$@"', desc = "$EDITOR", block = true, for = "unix" },
+]
