@@ -1,7 +1,12 @@
 return {
     {
         'williamboman/mason.nvim',
-        opts = {},
+        opts = {
+            registries = {
+                "github:mason-org/mason-registry",
+                "github:Crashdummyy/mason-registry",
+            },
+        },
     },
     {
         'WhoIsSethDaniel/mason-tool-installer.nvim',
@@ -22,6 +27,7 @@ return {
                 'sqlls',
                 'html-lsp',
                 'jdtls',
+                'roslyn',
 
                 -- formatters and linters
 
@@ -30,10 +36,9 @@ return {
                 -- 'stylua',             -- lua formatter
                 'shfmt',              -- Shell formatter
                 'google-java-format', -- java formatter
-
                 'ruff',               -- Python linter and formatter
-
                 'eslint_d',           -- ts/js linter
+                'csharpier',
 
                 -- debuggers
                 'debugpy',
