@@ -52,13 +52,13 @@ vset('n', '<Right>', ':vertical resize +2<CR>', opts)
 -- Buffers
 vset('n', '<Tab>', ':bnext<CR>', opts)
 vset('n', '<S-Tab>', ':bprevious<CR>', opts)
-vset('n', '<leader>x', ':bdelete!<CR>', opts) -- close buffer
+vset('n', '<leader>x', ':bdelete!<CR>', opts)   -- close buffer
 vset('n', '<leader>b', '<cmd> enew <CR>', opts) -- new buffer
 
 -- Window management
-vset('n', '<leader>v', '<C-w>v', opts) -- split window vertically
-vset('n', '<leader>h', '<C-w>s', opts) -- split window horizontally
-vset('n', '<leader>se', '<C-w>=', opts) -- make split windows equal width & height
+vset('n', '<leader>v', '<C-w>v', opts)     -- split window vertically
+vset('n', '<leader>h', '<C-w>s', opts)     -- split window horizontally
+vset('n', '<leader>se', '<C-w>=', opts)    -- make split windows equal width & height
 vset('n', '<leader>c', ':close<CR>', opts) -- close current split window
 
 -- Navigate between splits

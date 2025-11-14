@@ -4,8 +4,12 @@ preview = true             # Enable file preview
 sort = "modified_desc"     # Sort files by modified date descending
 open_with_nvim = true      # Open files with Neovim
 
+[mgr]
+
+ratio = [1,2,3]
+
 [ui]
-theme = "catppuccin-mocha"  # Theme for Yazi UI
+theme = "catppuccin-mocha"   # Theme for Yazi UI
 show_icons = true            # Show file icons
 columns = 2                  # Number of columns in directory view
 border = "rounded"           # Rounded border style

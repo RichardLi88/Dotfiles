@@ -10,6 +10,7 @@
     "network",
     "pulseaudio",
     "battery",
+    "bluetooth",
     "clock"
   ],
   "hyprland/workspaces": {
@@ -58,5 +59,17 @@
       ]
     },
     "on-click": "pavucontrol"
+  },
+  "bluetooth": {
+    // Optional: specify controller
+    // "controller": "controller1",
+    "format": "<span size='13000' foreground='#b4befe'>󰂯 </span>{status}",
+    "format-on": "<span size='13000' foreground='#b4befe'>󰂯 </span>{status}",
+    "format-off": "<span size='13000' foreground='#b4befe'>󰂲 </span>Off",
+    "format-disabled": "<span size='13000' foreground='#E38C8F'>󰂲 </span>Disabled",
+    "format-connected": "<span size='13000' foreground='#b4befe'>󰂱 </span>{num_connections}",
+    "tooltip-format": "{status}",
+    "tooltip-format-connected": "{device_enumerate}",
+    "tooltip-format-enumerate-connected": "{device_alias}\t{device_address}"
   }
 }

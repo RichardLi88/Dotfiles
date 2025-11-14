@@ -59,6 +59,7 @@ button:hover {
 #pulseaudio,
 #clock,
 #battery,
+#bluetooth,
 #cpu,
 #memory,
 #disk,
@@ -69,31 +70,13 @@ button:hover {
 #network,
 #mode,
 #scratchpad {
+  color: @lavender;
   margin-top: 2px;
   margin-bottom: 2px;
   margin-left: 4px;
   margin-right: 4px;
   padding-left: 4px;
   padding-right: 4px;
-}
-
-#clock {
-  color: @lavender;
-  border-bottom: 2px solid @lavender;
-}
-
-#clock.date {
-  color: @lavender;
-  border-bottom: 2px solid @lavender;
-}
-
-#pulseaudio {
-  color: @lavender;
-  border-bottom: 2px solid @lavender;
-}
-
-#network {
-  color: @lavender;
   border-bottom: 2px solid @lavender;
 }
 
@@ -106,11 +89,6 @@ button:hover {
   color: @red;
 }
 
-#battery {
-  color: @lavender;
-  border-bottom: 2px solid @lavender;
-}
-
 /* If workspaces is the leftmost module, omit left margin */
 .modules-left > widget:first-child > #workspaces {
   margin-left: 10px;
@@ -119,11 +97,4 @@ button:hover {
 /* If workspaces is the rightmost module, omit right margin */
 .modules-right > widget:last-child > #clock {
   margin-right: 20px;
-}
-
-#custom-vpn {
-  color: @lavender;
-  border-radius: 15px;
-  padding-left: 6px;
-  padding-right: 6px;
 }
