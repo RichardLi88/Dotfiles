@@ -27,9 +27,6 @@ vset('n', '<C-s>', '<cmd> w <CR>', opts)
 -- save file without auto-formatting
 vset('n', '<leader>sn', '<cmd>noautocmd w <CR>', opts)
 
--- quit file
-vset('n', '<C-q>', '<cmd> q <CR>', opts)
-
 -- delete single character without copying into register
 vset('n', 'x', '"_x', opts)
 
@@ -61,9 +58,6 @@ vset('n', '<leader>h', '<C-w>s', opts)     -- split window horizontally
 vset('n', '<leader>se', '<C-w>=', opts)    -- make split windows equal width & height
 vset('n', '<leader>c', ':close<CR>', opts) -- close current split window
 
--- Navigate between splits
-vset('n', '<C-A-[>', ':wincmd h<CR>', opts)
-vset('n', '<C-A-]>', ':wincmd l<CR>', opts)
 
 -- Stay in indent mode
 vset('v', '<', '<gv', opts)
@@ -76,9 +70,6 @@ vset('n', '<C-;>', ':Neotree toggle<CR>', opts)
 
 --keep last copied(yanked)
 vset('v', 'p', '"_dP', opts)
-
---copy and paste in visual
-vset('v', '<C-S-c>', '"+y', opts)
 
 -- -- Shift tab to go back in insert mode
 vset('i', '<S-Tab>', '<BS>', opts)
