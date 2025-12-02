@@ -1,5 +1,7 @@
 {
     "workbench.colorTheme": "Catppuccin Mocha",
+    "editor.fontFamily": "\"JetBrainsMono Nerd Font\", \"Cascadia Code Nerd Font\", Consolas, \"Courier New\", monospace",
+    "editor.fontLigatures": true,
     "vim.vimrc.enable": true,
     "vim.vimrc.path": "c:\\Users\\t-richali\\.vscodevimrc",
     // Display line numbers relative to the current cursor position
