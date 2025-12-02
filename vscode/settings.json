@@ -1,5 +1,5 @@
 {
-    "workbench.colorTheme": "Dracula Theme",
+    "workbench.colorTheme": "Catppuccin Mocha",
     "vim.vimrc.enable": true,
     "vim.vimrc.path": "c:\\Users\\t-richali\\.vscodevimrc",
     // Display line numbers relative to the current cursor position
