@@ -1,70 +1,91 @@
 {
-    "workbench.colorTheme": "Catppuccin Mocha",
-    "editor.fontFamily": "\"JetBrainsMono Nerd Font\", \"Cascadia Code Nerd Font\", Consolas, \"Courier New\", monospace",
-    "editor.fontLigatures": true,
-    "vim.vimrc.enable": true,
-    "vim.vimrc.path": "c:\\Users\\t-richali\\.vscodevimrc",
-    // Display line numbers relative to the current cursor position
-    "editor.lineNumbers": "relative",
-    // Prevent scrolling beyond the last line of the file
-    "editor.scrollBeyondLastLine": false,
-    // Keep 8 lines visible above and below the cursor when scrolling
-    "editor.cursorSurroundingLines": 8,
-    // Enable smooth scrolling animation
-    "editor.smoothScrolling": true,
-    // Enable easymotion plugin for quick navigation
-    "vim.easymotion": true,
-    // Enable incremental search highlighting
-    "vim.incsearch": true,
-    // Use system clipboard for vim operations
-    "vim.useSystemClipboard": true,
-    // Enable Ctrl key combinations
-    "vim.useCtrlKeys": true,
-    // Enable search highlight
-    "vim.hlsearch": true,
-    // Set space as the leader key
-    "vim.leader": " ",
-    // Enable vim-sneak plugin for improved motion
-    "vim.sneak": true,
-    // Use relative line numbers in normal mode
-    "vim.smartRelativeLine": true,
-    "vim.normalModeKeyBindingsNonRecursive": [
-        // Code Actions
-        {
-        // Rename symbol with leader+r+n
-        "before": ["<leader>", "r", "n"],
-        "commands": ["editor.action.rename"]
-        },
-        {
-        // Rename file with leader+r+f
-        "before": ["<leader>", "r", "f"],
-        "commands": ["fileutils.renameFile"]
-        },
-        // Window Management
-        {
-        // Split editor with leader+w
-        "before": ["<leader>", "v"],
-        "commands": ["workbench.action.splitEditor"]
-        },
-        {
-        // Clear search highlighting with Ctrl+n
-        "before": ["<leader>", "/"],
-        "commands": [":nohl"]
-        },
-        {
-        "before": ["<tab>"],
-        "commands": [":bn"]
-        },
-        {
-            "before": ["<S-tab>"],
-            "commands": [":bp"]
-        },
-        {
-            "before": ["<leader>", "c"],
-            "commands": [
-            "workbench.action.closeActiveEditor"
-            ]
-        },
-    ],
-    "github.copilot.nextEditSuggestions.enabled": true,
+  "workbench.colorTheme": "Catppuccin Mocha",
+  "editor.fontFamily": "\"JetBrainsMono Nerd Font\", \"Cascadia Code Nerd Font\", Consolas, \"Courier New\", monospace",
+  "editor.fontLigatures": true,
+  "editor.minimap.enabled": false,
+  "vim.vimrc.enable": true,
+  "vim.vimrc.path": "c:\\Users\\t-richali\\.vscodevimrc",
+  "editor.lineNumbers": "relative",
+  "editor.scrollBeyondLastLine": false,
+  "editor.cursorSurroundingLines": 8,
+  "editor.smoothScrolling": true,
+  "vim.easymotion": true,
+  "vim.incsearch": true,
+  // "vim.useSystemClipboard": true,
+  "vim.useCtrlKeys": true,
+  "vim.hlsearch": true,
+  "vim.leader": " ",
+  // Enable vim-sneak plugin for improved motion
+  "vim.sneak": true,
+  // Use relative line numbers in normal mode
+  "vim.smartRelativeLine": true,
+  "vim.normalModeKeyBindingsNonRecursive": [
+    // Code Actions
+    {
+      // Rename symbol with leader+r+n
+      "before": ["<leader>", "r", "n"],
+      "commands": ["editor.action.rename"]
+    },
+    // Window Management
+    {
+      // Split editor with leader+w
+      "before": ["<leader>", "v"],
+      "commands": ["workbench.action.splitEditor"]
+    },
+    {
+      // Clear search highlighting with Ctrl+n
+      "before": ["<leader>", "/"],
+      "commands": [":nohl"]
+    },
+    {
+      "before": ["<tab>"],
+      "commands": [":bn"]
+    },
+    {
+      "before": ["<S-tab>"],
+      "commands": [":bp"]
+    },
+    {
+      "before": ["c", "a"],
+      "commands": ["editor.action.quickFix"]
+    },
+    {
+      "before": ["<leader>", "x"],
+      "commands": ["workbench.action.closeActiveEditor"]
+    },
+    {
+      "before": ["<leader>", "f", "m"],
+      "commands": ["editor.action.formatDocument"]
+    },
+    {
+      "before": ["<leader>", "f", "f"],
+      "commands": ["workbench.action.quickOpen"]
+    },
+    {
+      "before": ["<leader>", "f", "g"],
+      "commands": ["workbench.action.findInFiles"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["editor.action.showHover"]
+    }
+  ],
+  "vim.visualModeKeyBindingsNonRecursive": [
+    {
+      "before": ["J"],
+      "commands": ["editor.action.moveLinesDownAction"]
+    },
+    {
+      "before": ["K"],
+      "commands": ["editor.action.moveLinesUpAction"]
+    }
+  ],
+  "github.copilot.nextEditSuggestions.enabled": true,
+  "[jsonc]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "window.menuBarVisibility": "compact",
+  "[typescript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  }
 }
