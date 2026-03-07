@@ -28,6 +28,7 @@ return {
                 'html-lsp',
                 'jdtls',
                 'roslyn',
+                'clangd',
 
                 -- formatters and linters
 
