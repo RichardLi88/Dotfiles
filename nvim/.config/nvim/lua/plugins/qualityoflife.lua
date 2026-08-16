@@ -1,7 +1,7 @@
 return {
     {
         -- High-performance color highlighter
-        'norcalli/nvim-colorizer.lua',
+        'NvChad/nvim-colorizer.lua',
         opts = {},
     },
     {
