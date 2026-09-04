@@ -29,6 +29,7 @@ return {
                 'jdtls',
                 'roslyn',
                 'clangd',
+                'haskell-language-server',
 
                 -- formatters and linters
 
