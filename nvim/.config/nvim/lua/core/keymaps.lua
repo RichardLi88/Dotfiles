@@ -58,6 +58,13 @@ vset('n', '<leader>h', '<C-w>s', opts)     -- split window horizontally
 vset('n', '<leader>se', '<C-w>=', opts)    -- make split windows equal width & height
 vset('n', '<leader>c', ':close<CR>', opts) -- close current split window
 
+-- Move between windows from terminal mode
+vset('t', '<C-w>h', '<C-\\><C-n><C-w>h', opts)
+vset('t', '<C-w>j', '<C-\\><C-n><C-w>j', opts)
+vset('t', '<C-w>k', '<C-\\><C-n><C-w>k', opts)
+vset('t', '<C-w>l', '<C-\\><C-n><C-w>l', opts)
+vset('t', '<leader>c', '<C-\\><C-n>:close<CR>', opts)
+
 
 -- Stay in indent mode
 vset('v', '<', '<gv', opts)
