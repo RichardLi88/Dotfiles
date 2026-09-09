@@ -12,7 +12,6 @@ $git_status\
 [](fg:green bg:purple)\
 $time\
 [ ](fg:purple)\
-$fill\
 $python\
 $lua\
 $nodejs\

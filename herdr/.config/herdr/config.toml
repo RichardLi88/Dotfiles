@@ -36,6 +36,8 @@ delivery = "herdr"
 
 [ui]
 show_agent_labels_on_pane_borders = true
+pane_gaps = false        # Disables visual gap spacing between split panes
+pane_outer_borders = false # Removes the framing borders along the outside edges
 
 [experimental]
 kitty_graphics = true

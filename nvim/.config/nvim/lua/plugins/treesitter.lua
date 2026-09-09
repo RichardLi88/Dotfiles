@@ -25,7 +25,8 @@ local parsers = {
     'html',
     'cpp',
     'c',
-    'java'
+    'java',
+    'haskell'
 }
 
 return {
