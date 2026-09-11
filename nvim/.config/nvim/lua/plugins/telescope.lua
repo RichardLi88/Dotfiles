@@ -1,5 +1,36 @@
 return {
     'nvim-telescope/telescope.nvim',
+    cmd = 'Telescope',
+    keys = {
+        {
+            '<leader>ff',
+            function()
+                require('telescope.builtin').find_files()
+            end,
+            desc = 'Telescope find files',
+        },
+        {
+            '<leader>fg',
+            function()
+                require('telescope.builtin').live_grep()
+            end,
+            desc = 'Telescope live grep',
+        },
+        {
+            '<leader>fb',
+            function()
+                require('telescope.builtin').buffers()
+            end,
+            desc = 'Telescope buffers',
+        },
+        {
+            '<leader>fh',
+            function()
+                require('telescope.builtin').help_tags()
+            end,
+            desc = 'Telescope help tags',
+        },
+    },
     dependencies = {
         'nvim-lua/plenary.nvim',
         'nvim-telescope/telescope-ui-select.nvim',
@@ -14,12 +45,6 @@ return {
     },
     config = function()
         local telescope = require 'telescope'
-        local builtin = require 'telescope.builtin'
-
-        vim.keymap.set('n', '<leader>ff', builtin.find_files, { desc = 'Telescope find files' })
-        vim.keymap.set('n', '<leader>fg', builtin.live_grep, { desc = 'Telescope live grep' })
-        vim.keymap.set('n', '<leader>fb', builtin.buffers, { desc = 'Telescope buffers' })
-        vim.keymap.set('n', '<leader>fh', builtin.help_tags, { desc = 'Telescope help tags' })
 
         telescope.setup {
             pickers = {
@@ -28,6 +53,12 @@ return {
                     hidden = true,
                 },
             },
+            extensions = {
+                ['ui-select'] = require('telescope.themes').get_dropdown(),
+            },
         }
+
+        pcall(telescope.load_extension, 'fzf')
+        telescope.load_extension 'ui-select'
     end,
 }

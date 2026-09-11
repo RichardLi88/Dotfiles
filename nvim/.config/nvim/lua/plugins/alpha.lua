@@ -54,5 +54,19 @@ return {
         dashboard.section.footer.val = footer()
         dashboard.opts.noautocmd = true
         alpha.setup(dashboard.opts)
+
+        -- herdr-nvim starts Alpha in a persistent headless instance before its
+        -- half-width remote UI attaches. Recalculate the dashboard once the UI
+        -- has its real dimensions; Alpha's WinResized hook misses this case.
+        vim.api.nvim_create_autocmd({ 'UIEnter', 'VimResized' }, {
+            group = vim.api.nvim_create_augroup('AlphaResponsiveLayout', { clear = true }),
+            callback = function()
+                vim.schedule(function()
+                    if vim.bo.filetype == 'alpha' then
+                        alpha.redraw()
+                    end
+                end)
+            end,
+        })
     end,
 }

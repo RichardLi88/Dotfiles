@@ -36,10 +36,7 @@ return {
                 'prettierd',          --ts/js formatter
                 'prettier',           -- ts/js formatter
                 -- 'stylua',             -- lua formatter
-                'shfmt',              -- Shell formatter
-                'google-java-format', -- java formatter
                 'ruff',               -- Python linter and formatter
-                'eslint_d',           -- ts/js linter
                 'csharpier',
 
                 -- debuggers

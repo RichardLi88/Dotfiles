@@ -1,5 +1,15 @@
 return {
     'aaronik/treewalker.nvim',
+    keys = {
+        { '<A-k>',   '<cmd>Treewalker Up<cr>',        mode = { 'n', 'v' },           desc = 'Treewalker up' },
+        { '<A-j>',   '<cmd>Treewalker Down<cr>',      mode = { 'n', 'v' },           desc = 'Treewalker down' },
+        { '<A-h>',   '<cmd>Treewalker Left<cr>',      mode = { 'n', 'v' },           desc = 'Treewalker left' },
+        { '<A-l>',   '<cmd>Treewalker Right<cr>',     mode = { 'n', 'v' },           desc = 'Treewalker right' },
+        { '<A-S-k>', '<cmd>Treewalker SwapUp<cr>',    desc = 'Treewalker swap up' },
+        { '<A-S-j>', '<cmd>Treewalker SwapDown<cr>',  desc = 'Treewalker swap down' },
+        { '<A-S-h>', '<cmd>Treewalker SwapLeft<cr>',  desc = 'Treewalker swap left' },
+        { '<A-S-l>', '<cmd>Treewalker SwapRight<cr>', desc = 'Treewalker swap right' },
+    },
     opts = {
         highlight = true,
         highlight_duration = 250,
@@ -8,17 +18,6 @@ return {
     },
     config = function(_, opts)
         local treewalker = require 'treewalker'
-        -- movement
-        vim.keymap.set({ 'n', 'v' }, '<A-k>', '<cmd>Treewalker Up<cr>', { silent = true })
-        vim.keymap.set({ 'n', 'v' }, '<A-j>', '<cmd>Treewalker Down<cr>', { silent = true })
-        vim.keymap.set({ 'n', 'v' }, '<A-h>', '<cmd>Treewalker Left<cr>', { silent = true })
-        vim.keymap.set({ 'n', 'v' }, '<A-l>', '<cmd>Treewalker Right<cr>', { silent = true })
-
-        -- swapping
-        vim.keymap.set('n', '<A-S-k>', '<cmd>Treewalker SwapUp<cr>', { silent = true })
-        vim.keymap.set('n', '<A-S-j>', '<cmd>Treewalker SwapDown<cr>', { silent = true })
-        vim.keymap.set('n', '<A-S-h>', '<cmd>Treewalker SwapLeft<cr>', { silent = true })
-        vim.keymap.set('n', '<A-S-l>', '<cmd>Treewalker SwapRight<cr>', { silent = true })
         treewalker.setup(opts)
     end,
 }

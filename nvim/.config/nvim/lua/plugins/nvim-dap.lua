@@ -5,9 +5,31 @@ return {
             'nvim-neotest/nvim-nio',
             'rcarriga/nvim-dap-ui',
         },
+        keys = {
+            {
+                '<leader>db',
+                function()
+                    require('dap').toggle_breakpoint()
+                end,
+                desc = 'Toggle breakpoint',
+            },
+            {
+                '<leader>dB',
+                function()
+                    require('dap').set_breakpoint()
+                end,
+                desc = 'Set conditional breakpoint',
+            },
+            {
+                '<leader>dc',
+                function()
+                    require('dap').continue()
+                end,
+                desc = 'Continue debugging',
+            },
+        },
         config = function()
             local dap, dapui = require 'dap', require 'dapui'
-            local path = '~/.local/share/nvim/mason/packages/debugpy/venv/bin/python'
 
             dapui.setup()
 
@@ -23,26 +45,30 @@ return {
             dap.listeners.before.event_exited.dapui_config = function()
                 dapui.close()
             end
-            vim.keymap.set('n', '<Leader>db', dap.toggle_breakpoint, {})
-            vim.keymap.set('n', '<Leader>dB', dap.set_breakpoint, {})
-            vim.keymap.set('n', '<Leader>dc', dap.continue, {})
         end,
     },
     {
         'mfussenegger/nvim-dap-python',
+        ft = 'python',
         dependencies = {
             'mfussenegger/nvim-dap',
             'nvim-neotest/nvim-nio',
             'rcarriga/nvim-dap-ui',
+        },
+        keys = {
+            {
+                '<leader>dn',
+                function()
+                    require('dap-python').test_method()
+                end,
+                desc = 'Debug nearest Python test',
+            },
         },
         config = function()
             local dap_python = require 'dap-python'
 
             local path = '~/.local/share/nvim/mason/packages/debugpy/venv/bin/python'
 
-            vim.keymap.set('n', '<leader>dn', function()
-                dap_python.test_method()
-            end, { silent = true })
             dap_python.setup(path)
         end,
     },

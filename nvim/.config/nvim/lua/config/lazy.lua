@@ -31,11 +31,9 @@ function M.setup(spec)
         },
         -- automatically check for plugin updates
         checker = { enabled = true, notify = false },
-        opts = {
-            rocks = {
-                hererocks = false,
-                enabled = false,
-            },
+        rocks = {
+            hererocks = false,
+            enabled = false,
         },
     }
 end

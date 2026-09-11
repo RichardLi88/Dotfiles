@@ -16,7 +16,6 @@ return {
                 end,
             },
         },
-        picker = { enabled = true },
         quickfile = { enabled = true },
     },
 }
