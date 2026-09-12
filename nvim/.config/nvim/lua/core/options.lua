@@ -11,6 +11,7 @@ vim.o.swapfile = false
 vim.o.smartindent = true
 vim.o.showtabline = 2
 vim.o.termguicolors = true
+vim.o.colorcolumn = '80'
 vim.o.scrolloff = 5
 vim.o.sidescrolloff = 20
 vim.o.undofile = true
