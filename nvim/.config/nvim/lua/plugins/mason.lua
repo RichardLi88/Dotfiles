@@ -27,16 +27,15 @@ return {
                 'sqlls',
                 'html-lsp',
                 'jdtls',
-                'roslyn',
                 'clangd',
                 'haskell-language-server',
 
                 -- formatters and linters
 
-                'prettierd',          --ts/js formatter
-                'prettier',           -- ts/js formatter
+                'prettierd', --ts/js formatter
+                'prettier',  -- ts/js formatter
                 -- 'stylua',             -- lua formatter
-                'ruff',               -- Python linter and formatter
+                'ruff',      -- Python linter and formatter
                 'csharpier',
 
                 -- debuggers

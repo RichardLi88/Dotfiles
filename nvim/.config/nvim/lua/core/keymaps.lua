@@ -72,9 +72,6 @@ vset('v', '>', '>gv', opts)
 vset('v', '<S-Tab>', '<gv', opts)
 vset('v', '<Tab>', '>gv', opts)
 
--- Toggle Neotree
-vset('n', '<C-;>', ':Neotree toggle<CR>', opts)
-
 --keep last copied(yanked)
 vset('v', 'p', '"_dP', opts)
 

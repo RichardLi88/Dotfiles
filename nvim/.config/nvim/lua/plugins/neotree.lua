@@ -7,6 +7,9 @@ return {
         'MunifTanjim/nui.nvim',
     },
     cmd = 'Neotree',
+    keys = {
+        { '<C-;>', '<cmd>Neotree toggle<cr>', desc = 'Toggle Neotree' },
+    },
     ---@module "neo-tree"
     ---@type neotree.Config?
     opts = {
