@@ -1,0 +1,12 @@
+[tool.ruff]
+
+line-length = 100
+
+[tool.ruff.lint]
+
+# E501 -> line length violation
+# E403 -> import * used, unable to detect undefined names
+# E405 -> __ may be undefined, or defined from * imports
+ignore = ["E501", "F403", "F405"]
+
+[tool.ruff.format]

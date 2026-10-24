@@ -1,0 +1,15 @@
+[Added Associations]
+image/png=gwenview-3.desktop;gwenview-2.desktop;gwenview.desktop;
+application/octet-stream=code-oss.desktop;
+application/epub+zip=com.google.Chrome.desktop;
+
+[Default Applications]
+image/png=gwenview-3.desktop;
+text/html=google-chrome.desktop
+x-scheme-handler/about=google-chrome.desktop
+x-scheme-handler/http=google-chrome.desktop
+x-scheme-handler/https=google-chrome.desktop
+x-scheme-handler/unknown=google-chrome.desktop
+x-scheme-handler/obsidian=obsidian.desktop
+application/octet-stream=code-oss.desktop
+application/epub+zip=com.google.Chrome.desktop

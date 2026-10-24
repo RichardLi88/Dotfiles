@@ -1,0 +1,3 @@
+" stay in visual mode after indenting
+xnoremap < <gv
+xnoremap > >gv
