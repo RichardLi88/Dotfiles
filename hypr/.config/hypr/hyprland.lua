@@ -8,6 +8,7 @@ require("custom/windows")
 
 hl.on("hyprland.start", function()
     hl.exec_cmd("hyprpaper")
+    hl.exec_cmd("dunst")
 end)
 
 hl.config({

@@ -18,5 +18,5 @@ highlight_selection = "cyan" # Highlight color for selected item
 [opener]
 # Command to open files (uses Neovim by default)
 edit = [
-	{ run = 'nvim "$@"', desc = "$EDITOR", block = true, for = "unix" },
+	{ run = 'nvim %s', desc = "$EDITOR", block = true, for = "unix" },
 ]
