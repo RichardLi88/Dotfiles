@@ -37,6 +37,7 @@ return {
                 -- 'stylua',             -- lua formatter
                 'ruff',      -- Python linter and formatter
                 'csharpier',
+                'clang-format',
 
                 -- debuggers
                 'debugpy',
