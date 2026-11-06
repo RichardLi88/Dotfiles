@@ -1,3 +1,14 @@
+# Homebrew tools must also be available in new terminal sessions.
+if [[ $OSTYPE == darwin* ]]; then
+    for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+        if [[ -x "$brew_path" ]]; then
+            eval "$("$brew_path" shellenv)"
+            break
+        fi
+    done
+    unset brew_path
+fi
+
 export PATH=$HOME/bin:$HOME/.local/bin:/usr/local/bin:$PATH
 
 export ZSH="$HOME/.oh-my-zsh"
@@ -32,7 +43,7 @@ eval "$(zoxide init zsh)"
 #THIS MUST BE AT THE END OF THE FILE FOR SDKMAN TO WORK!!!
 export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
-export PATH="/home/richard/.splashkit:$PATH"
+export PATH="$HOME/.splashkit:$PATH"
 
-[ -f "/home/richard/.ghcup/env" ] && . "/home/richard/.ghcup/env" # ghcup-env
+[ -f "$HOME/.ghcup/env" ] && . "$HOME/.ghcup/env" # ghcup-env
 export PATH="$HOME/.npm-global/bin:$PATH"

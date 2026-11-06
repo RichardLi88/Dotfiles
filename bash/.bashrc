@@ -8,6 +8,17 @@ case $- in
 *) return ;;
 esac
 
+# Homebrew tools must also be available in new terminal sessions.
+if [[ $OSTYPE == darwin* ]]; then
+    for brew_path in /opt/homebrew/bin/brew /usr/local/bin/brew; do
+        if [[ -x "$brew_path" ]]; then
+            eval "$("$brew_path" shellenv)"
+            break
+        fi
+    done
+    unset brew_path
+fi
+
 # don't put duplicate lines or lines starting with space in the history.
 # See bash(1) for more options
 HISTCONTROL=ignoreboth
@@ -149,7 +160,7 @@ export SDKMAN_DIR="$HOME/.sdkman"
 [[ -s "$HOME/.sdkman/bin/sdkman-init.sh" ]] && source "$HOME/.sdkman/bin/sdkman-init.sh"
 
 eval "$(zoxide init bash)"
-source ~/.local/share/blesh/ble.sh
+[[ ! -f "$HOME/.local/share/blesh/ble.sh" ]] || source "$HOME/.local/share/blesh/ble.sh"
 
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"                   # This loads nvm

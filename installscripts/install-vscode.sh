@@ -1,12 +1,12 @@
-#!/bin/bash
+#!/usr/bin/env bash
+source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 
-set -e
-
-echo "🔧 Installing VS Code (open-source) via pacman..."
-
-# Install VS Code
-echo "Installing VS Code..."
-sudo pacman -S --needed code
-
-echo "✅ VS Code installation complete!"
-echo "You can launch it with 'code'"
+if [[ $DOTFILES_OS == Linux ]]; then
+  install_packages code
+  stow_config code-oss
+else
+  install_packages --cask visual-studio-code
+  for file in settings.json keybindings.json; do
+    link_file "$repo/vscode/$file" "$HOME/Library/Application Support/Code/User/$file"
+  done
+fi

@@ -1,23 +1,6 @@
 #!/usr/bin/env bash
-set -euo pipefail
+source "$(dirname "${BASH_SOURCE[0]}")/common.sh"
 
-# Install Yazi and other utilities on Arch Linux
-
-PACKAGES=(
-    yazi
-    ffmpeg
-    p7zip
-    jq
-    poppler
-    fd
-    ripgrep
-    fzf
-    zoxide
-    resvg
-    imagemagick
-)
-
-echo "Installing packages: ${PACKAGES[*]}"
-sudo pacman -S --noconfirm "${PACKAGES[@]}"
-
-echo "Installation complete!"
+install_packages yazi ffmpeg jq poppler fzf zoxide resvg imagemagick
+if [[ $DOTFILES_OS == Darwin ]]; then install_packages sevenzip; fi
+stow_config yazi

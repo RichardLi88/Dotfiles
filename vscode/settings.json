@@ -4,7 +4,7 @@
   "editor.fontLigatures": true,
   "editor.minimap.enabled": false,
   "vim.vimrc.enable": true,
-  "vim.vimrc.path": "c:\\Users\\t-richali\\.vscodevimrc",
+  "vim.vimrc.path": "~/.vscodevimrc",
   "editor.lineNumbers": "relative",
   "editor.scrollBeyondLastLine": false,
   "editor.cursorSurroundingLines": 8,
